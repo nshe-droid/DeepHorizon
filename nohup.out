@@ -1,0 +1,827 @@
+192.168.1.222 - - [20/Jun/2026 14:45:06] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:06] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:07] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:07] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:07] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:07] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:07] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:07] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:08] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:08] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:08] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:08] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:08] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:08] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:09] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 14:45:09] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 14:45:13] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 14:45:13] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 14:45:20] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:45:21] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 14:45:21] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 14:46:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:46:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:46:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:46:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:46:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 14:46:29] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 14:46:29] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:19:50] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:19:50] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:19:59] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:20:00] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:20:00] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:20:00] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:20:00] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:20:41] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:20:42] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:20:42] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:20:50] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:20:50] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:20:50] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:20:51] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:20:51] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:21:54] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:21:55] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:21:55] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:22:41] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:22:41] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:22:41] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:22:42] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:22:42] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:23:31] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:23:31] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:23:31] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:23:32] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:23:32] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:24:00] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:02] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:24:02] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:24:23] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:24:23] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:24] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:24:24] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:24:24] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:24:24] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:24:29] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:31] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:24:31] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:24:52] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:24:52] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:52] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:52] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:53] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:24:54] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:24:54] "GET /favicon.ico HTTP/1.1" 404 -
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/usr/lib/python3.13/http/server.py", line 1323, in <module>
+    test(
+    ~~~~^
+        HandlerClass=handler_class,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        protocol=args.protocol,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/http/server.py", line 1270, in test
+    with ServerClass(addr, HandlerClass) as httpd:
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 457, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 1317, in server_bind
+    return super().server_bind()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use
+192.168.1.222 - - [20/Jun/2026 15:38:14] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:38:14] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:38:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:38:22] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:38:22] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:38:45] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:38:45] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:38:45] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:38:46] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:38:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:38:58] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:38:59] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:38:59] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:40:09] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:40:10] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:40:10] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:41:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:41:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:41:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:41:19] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:41:19] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:41:26] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:41:26] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:41:28] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:41:28] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:42:24] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:42:24] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:42:24] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:42:25] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:42:25] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:42:26] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:42:26] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:42:26] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:42:26] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:42:26] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:42:26] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:42:52] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:42:52] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:42:53] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:42:53] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:43:36] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:43:37] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:43:37] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:43:37] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:44:07] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:44:08] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:44:08] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:44:47] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:44:47] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:44:49] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:44:49] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:45:18] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:45:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:45:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:45:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:45:20] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:45:20] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:45:38] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:45:38] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:45:38] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:45:39] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:45:39] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:46:00] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:46:00] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:46:01] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:46:01] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:47:03] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:47:04] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:47:04] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:47:12] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:47:12] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:47:12] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:47:12] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:47:14] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:47:14] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:48:14] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:48:16] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:48:16] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 15:48:27] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 15:48:27] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:48:27] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 15:48:28] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 15:48:28] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:03:46] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:03:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:03:47] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:03:47] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:06:24] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:24] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:26] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:27] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:27] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:27] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:27] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:27] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:28] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:29] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:29] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:29] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:06:29] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:06:34] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:06:34] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:06:44] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:44] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:45] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:45] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:45] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:45] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:45] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:45] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:46] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:47] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:48] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:06:48] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:06:48] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:06:54] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:06:54] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:06:54] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:06:54] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:06:54] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:06:54] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:07:19] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:07:19] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:07:23] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:23] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:07:23] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:07:23] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:24] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:24] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:24] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:24] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:24] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:24] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:25] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:25] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:25] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:25] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:26] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:26] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:26] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:26] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:27] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:07:28] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:07:28] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:07:30] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:07:30] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:09:18] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:18] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:19] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:09:19] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:20] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:21] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:21] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:21] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:21] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:21] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:21] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:22] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:23] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:23] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:09:23] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:23] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:28] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:29] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:29] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:29] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:29] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:29] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:29] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:30] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:31] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:15:31] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:15:34] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:15:34] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:15:55] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:15:55] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:15:57] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:15:57] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:16:10] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:16:10] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:16:10] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:16:10] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:16:11] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:16:11] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:16:31] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:16:31] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:16:32] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:16:32] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:16:53] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:16:53] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:16:53] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:16:54] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:16:54] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:17:16] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:17:16] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:17:16] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:17:16] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:17:17] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:17:17] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 16:17:39] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:17:39] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:17:39] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 16:17:39] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 16:17:41] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 16:17:41] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:18:31] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:31] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:33] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:34] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:18:35] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:18:35] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:18:45] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:18:45] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:19:01] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:19:02] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:19:02] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:19:41] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:19:41] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:19:41] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:19:42] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:19:42] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:22:41] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:22:42] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:22:42] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:23:02] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:23:03] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:23:03] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:23:04] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:23:04] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:38:19] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:19] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:20] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:20] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:20] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:20] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:20] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:20] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:21] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:21] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:21] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:21] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:21] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:21] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:22] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:38:22] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:38:28] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:38:28] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:38:34] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:38:34] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:38:35] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:38:35] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:44:15] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:15] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:16] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:16] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:16] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:16] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:16] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:16] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:17] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:17] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:17] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:17] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:17] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:17] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:18] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:19] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:19] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:19] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:44:19] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:44:19] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:44:21] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:44:21] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:45:33] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:45:33] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:45:34] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:45:34] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:46:21] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:46:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:46:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:46:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:46:22] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:46:23] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:46:23] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:47:02] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:47:02] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:47:02] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:47:03] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:47:03] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:47:40] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:47:40] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:47:40] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:47:40] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:47:41] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:47:41] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:48:39] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:48:39] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:48:40] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:48:40] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:49:19] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:49:20] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:49:21] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:49:21] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:50:00] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:50:00] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:50:00] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:50:00] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:50:01] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:50:01] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:50:51] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:50:51] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:50:51] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:50:53] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:50:53] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:51:10] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:51:11] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:51:11] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:57:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:21] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:23] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:24] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:25] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:25] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:25] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:25] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:25] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:57:25] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:57:44] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:57:44] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:57:53] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:57:53] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:57:54] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:57:54] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 21:58:44] "GET / HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:58:44] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:58:44] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:58:44] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 21:58:44] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 21:58:45] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 21:58:45] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 22:00:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:00:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:00:21] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 22:00:22] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 22:00:22] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 22:09:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:21] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:22] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:23] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:09:24] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 22:09:24] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 22:09:28] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 22:09:28] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 22:20:17] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:17] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:18] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:18] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:18] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:18] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:18] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:18] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:19] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:19] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:19] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:19] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 22:20:20] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 22:20:20] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 22:20:24] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 22:20:24] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:00:48] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:48] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:49] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:49] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:49] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:49] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:49] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:49] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:50] "GET /Assets/shild.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:50] "GET /Assets/life.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:50] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:51] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:51] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:51] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:51] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:51] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:52] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:00:53] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:00:53] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:01:04] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:01:04] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:02:30] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:02:30] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:02:30] "GET /Assets/life.png HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:02:32] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:02:32] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:22:35] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:35] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:36] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:36] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:36] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:36] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:36] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:36] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:37] "GET /Assets/shild.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:37] "GET /Assets/life.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:37] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:37] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:37] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:38] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:22:39] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:22:39] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:22:42] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:22:42] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET /Assets/shild.png HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:23:33] "GET /Assets/life.png HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:23:34] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:23:34] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:27:43] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:43] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:44] "GET /Assets/shild.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/life.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:45] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:27:46] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:27:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:27:49] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:27:49] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:32:40] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:40] "GET /game.js HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/background.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/background%20nest%20level.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/Player.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/boss1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/boss2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/boss3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/shild.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:41] "GET /Assets/life.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy1.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy2.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy3.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy4.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy5.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy6.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy7.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy8.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:42] "GET /Assets/enemy9.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/enemy10.png HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/laser%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/laser%20from%20enemy.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/rockets%20from%20player.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/explotion1.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/explotion2.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Assets/explotion3.PNG HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Sound/explotion.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Sound/Laser.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /Sound/PowerUp.wav HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:32:43] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:32:43] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:32:46] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:32:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:32:46] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:32:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:32:46] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:32:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:34:21] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:34:21] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:34:22] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:34:22] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET / HTTP/1.1" 200 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET /game.js HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET /Assets/shild.png HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:41:28] "GET /Assets/life.png HTTP/1.1" 304 -
+192.168.1.222 - - [20/Jun/2026 23:41:31] code 404, message File not found
+192.168.1.222 - - [20/Jun/2026 23:41:31] "GET /favicon.ico HTTP/1.1" 404 -
