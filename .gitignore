@@ -1,0 +1,13 @@
+# Server- och loggfiler
+nohup.out
+*.log
+
+# Ljudprojektfiler (Audacity)
+*.aup3
+*.aup3-wal
+*.aup3-shm
+
+# OS-skräpfiler
+.DS_Store
+Thumbs.db
+desktop.ini
